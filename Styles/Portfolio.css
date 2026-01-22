@@ -1,0 +1,59 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ .google-sans {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+/* shared style */
+
+.btn {
+   background-color: #FD6E0A;
+   border: none;
+   padding: 18px 35px;
+   border-radius: 5px;
+   font-size: 20px;
+   font-weight: bold;
+   color: white;
+}
+color-orange {
+   color: #FD6E0A; }
+/* main style */
+ Header{
+    background-color: #FFF8F3;
+    padding-top: 50px;
+    align-items: center;
+     
+}
+
+/* nav er design */
+nav {
+   width: 106.8%px;
+   max-width: 1140px;
+   margin: 0px auto; 
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+} 
+/* nav barer Logo design */
+.logo h2 {
+   font-size: 45px;
+   font-weight: 900px;
+
+}
+/* nav barer ul gular design  */
+
+nav .menu {
+   display: flex;
+   list-style-type: none;
+   gap: 51px;
+   align-items: center;
+}
+/* nav barer menu er ancor gular design */
+nav .menu a {
+ font-size: 20px;
+ color: #474747;
+ text-decoration: none;
+}
